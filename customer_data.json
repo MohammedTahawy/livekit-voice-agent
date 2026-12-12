@@ -1,0 +1,8 @@
+{
+  "customer_name": "Ahmed Hassan",
+  "phone": "010-XXXX-1234",
+  "outcome": "payment_promised_partial",
+  "notes": "Customer will pay 50 EGP today, 50 EGP in two weeks, and 750 EGP in three months.",
+  "payment_promise_date": "today, two weeks, three months",
+  "payment_amount": "50 Egyptian pounds today, 50 Egyptian pounds in two weeks, 750 Egyptian pounds in three months"
+}
